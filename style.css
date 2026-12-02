@@ -502,6 +502,13 @@ a {
   display: block;
 }
 
+.project-image iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
 .image-note {
   position: absolute;
   bottom: 10px;
