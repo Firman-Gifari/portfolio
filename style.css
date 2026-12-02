@@ -58,15 +58,12 @@ a {
   font-family: Manrope, sans-serif;
 }
 
-.brand span {
-  display: grid;
-  place-items: center;
+.brand img {
   width: 38px;
   height: 38px;
-  border-radius: 12px;
-  background: #246bfe;
-  color: white;
-  font-weight: 800;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
 }
 
 .brand b {
@@ -235,11 +232,19 @@ a {
   width: 190px;
   height: 190px;
   border-radius: 50%;
+  overflow: hidden;
   display: grid;
   place-items: center;
   background: linear-gradient(145deg, #5793ff, #1749a4);
-  font: 800 66px Manrope, sans-serif;
   box-shadow: 0 0 0 18px #ffffff0b, 0 0 0 40px #ffffff08;
+}
+
+.profile-monogram img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
 }
 
 .hero-orbit {
