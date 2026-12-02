@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#365044"/><stop offset="1" stop-color="#0b1730"/></linearGradient><pattern id="p" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#ffffff" stroke-opacity=".07"/></pattern></defs>
+<rect width="1200" height="650" fill="url(#g)"/><rect width="1200" height="650" fill="url(#p)"/>
+<circle cx="1020" cy="100" r="250" fill="#9dc9a9" opacity=".12"/><circle cx="150" cy="620" r="260" fill="#9dc9a9" opacity=".10"/>
+<rect x="80" y="90" width="1040" height="470" rx="28" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".2"/>
+<text x="600" y="290" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="54" font-weight="700">SMART BANK</text>
+<text x="600" y="355" text-anchor="middle" fill="#9dc9a9" font-family="Arial,sans-serif" font-size="25">Ganti dengan foto prototipe</text>
+<text x="600" y="500" text-anchor="middle" fill="#ffffff" fill-opacity=".45" font-family="Arial,sans-serif" font-size="18">PORTFOLIO DOCUMENTATION IMAGE PLACEHOLDER</text>
+</svg>
